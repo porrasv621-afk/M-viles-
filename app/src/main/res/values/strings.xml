@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">CrudApp</string>
+
+    <string name="login_subtitle">Ingrese sus credenciales</string>
+    <string name="login_username_label">Correo</string>
+    <string name="login_password_label">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="login_card_title">Acceso al sistema</string>
+    <string name="login_username_required">Ingrese el correo</string>
+    <string name="login_password_required">Ingrese la contraseña</string>
+    <string name="login_invalid_credentials">Correo o contraseña incorrectos</string>
+
+    <string name="products_title">Productos</string>
+    <string name="products_welcome">Bienvenido, %1$s</string>
+    <string name="products_empty">No hay productos registrados</string>
+    <string name="logout_button">Cerrar sesión</string>
+    <string name="product_new_button">Nuevo producto</string>
+    <string name="product_edit_button">Editar</string>
+    <string name="product_delete_button">Eliminar</string>
+    <string name="product_price_label">Precio</string>
+    <string name="product_quantity_label">Cantidad</string>
+
+    <string name="form_title_new">Nuevo producto</string>
+    <string name="form_title_edit">Editar producto</string>
+    <string name="form_name_label">Nombre</string>
+    <string name="form_description_label">Descripción</string>
+    <string name="form_price_label">Precio</string>
+    <string name="form_quantity_label">Cantidad</string>
+    <string name="form_save_button">Guardar</string>
+    <string name="form_cancel_button">Cancelar</string>
+    <string name="form_name_required">Ingrese el nombre del producto</string>
+    <string name="form_price_invalid">Ingrese un precio válido (0 o mayor)</string>
+    <string name="form_quantity_invalid">Ingrese una cantidad válida (entero, 0 o mayor)</string>
+
+    <string name="delete_dialog_title">Eliminar producto</string>
+    <string name="delete_dialog_message">¿Seguro que desea eliminar \"%1$s\"? Esta acción no se puede deshacer.</string>
+    <string name="delete_dialog_confirm">Eliminar</string>
+    <string name="delete_dialog_cancel">Cancelar</string>
+</resources>
